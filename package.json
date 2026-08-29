@@ -1,0 +1,28 @@
+{
+  "name": "content-moderation-system",
+  "version": "1.0.0",
+  "description": "Multi-Modal AI Content Moderation System with Deepfake, NSFW, and Toxic Content Detection",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "backend": "cd backend && npm start",
+    "frontend": "cd frontend && npm start",
+    "ml": "cd ml_service && python main.py"
+  },
+  "keywords": [
+    "content-moderation",
+    "ai",
+    "deepfake-detection",
+    "nsfw-detection",
+    "clip",
+    "react",
+    "express",
+    "fastapi"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^7.0.0"
+  }
+}
